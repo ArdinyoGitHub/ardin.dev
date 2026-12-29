@@ -4,7 +4,7 @@
   "name": "Straycat",
   "category": "software",
   "kind": "Python",
-  "text": "Linux launcher for games that did not come from a store. Adds a folder of games in bulk and restores the library in one step. Fork of Lutris.",
+  "text": "Linux game launcher for every game you own. Adds a folder of games in bulk and restores the library in one step. Fork of Lutris.",
   "logo": [
    "icon",
    "straycat.svg"
