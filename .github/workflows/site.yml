@@ -1,0 +1,46 @@
+name: Site
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 4 * * *" # every day, 07:17 in Turkey
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Refresh download counts
+        run: python3 update-stats.py
+      - name: Build
+        run: |
+          python3 build.py
+          mkdir _site
+          cp -r index.html projects style.css site.js fonts img logos bg sprites _site/
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5
+      - name: Save counts
+        run: |
+          git diff --quiet stats.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update download counts" stats.json
+          git pull --rebase
+          git push

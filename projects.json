@@ -1,0 +1,492 @@
+[
+ {
+  "id": "straycat",
+  "name": "Straycat",
+  "category": "software",
+  "kind": "Python",
+  "text": "Linux launcher for games that did not come from a store. Adds a folder of games in bulk and restores the library in one step. Fork of Lutris.",
+  "logo": [
+   "icon",
+   "straycat.svg"
+  ],
+  "shots": [],
+  "items": [],
+  "links": {
+   "GitHub": "https://github.com/ArdinyoGitHub/Straycat"
+  }
+ },
+ {
+  "id": "displaytube",
+  "name": "DisplayTube",
+  "category": "software",
+  "kind": "C#",
+  "text": "Turns an Android phone into a second screen over a USB cable, no Wi-Fi needed.",
+  "logo": [
+   "icon",
+   "displaytube.webp"
+  ],
+  "shots": [],
+  "items": [],
+  "links": {
+   "GitHub": "https://github.com/ArdinyoGitHub/DisplayTube"
+  }
+ },
+ {
+  "id": "modyukle",
+  "name": "Modyukle",
+  "category": "software",
+  "kind": "Python",
+  "text": "Uploads a mod to CurseForge, Modrinth, GitHub and Nexus Mods with one command.",
+  "shots": [],
+  "items": [],
+  "links": {
+   "GitHub": "https://github.com/ArdinyoGitHub/Modyukle"
+  }
+ },
+ {
+  "id": "bloxfruithook",
+  "name": "bloxfruithook",
+  "category": "software",
+  "kind": "Python",
+  "text": "Watches the Blox Fruits market and notifies your phone when a fruit is in stock.",
+  "shots": [],
+  "items": [],
+  "links": {
+   "GitHub": "https://github.com/ArdinyoGitHub/bloxfruithook"
+  }
+ },
+ {
+  "id": "mcnautica",
+  "name": "MCNAUTICA",
+  "category": "mods",
+  "kind": "Minecraft",
+  "text": "An ocean planet more than a kilometre deep, inspired by Subnautica. Meet leviathans, find the crashed Aurora and pilot the Seamoth, PRAWN Suit and Cyclops.",
+  "logo": [
+   "banner",
+   "mcnautica.webp"
+  ],
+  "shots": [
+   [
+    "mcnautica",
+    "The wreck of the Aurora lying in the sea"
+   ],
+   [
+    "mcnautica-1",
+    "The side of the Aurora"
+   ],
+   [
+    "mcnautica-2",
+    "Reef at 32 m"
+   ]
+  ],
+  "items": [
+   [
+    "peeper",
+    "Peeper"
+   ],
+   [
+    "ion_cube",
+    "Ion cube"
+   ],
+   [
+    "kyanite",
+    "Kyanite"
+   ]
+  ],
+  "links": {
+   "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/mcnautica"
+  },
+  "stats": {
+   "curseforge": "1857915"
+  }
+ },
+ {
+  "id": "mchol",
+  "name": "MCHOL",
+  "category": "mods",
+  "kind": "Minecraft",
+  "text": "High on Life in Minecraft: guns that talk, Bounty Hunter armor with a jetpack, and alien worlds to use them on.",
+  "logo": [
+   "banner",
+   "mchol.webp"
+  ],
+  "shots": [
+   [
+    "mchol",
+    "A pink alien forest under a purple sky"
+   ],
+   [
+    "mchol-1",
+    "Alien forest"
+   ],
+   [
+    "mchol-2",
+    "Alien sky"
+   ],
+   [
+    "mchol-3",
+    "Alien creature"
+   ],
+   [
+    "mchol-4",
+    "Alien character"
+   ]
+  ],
+  "items": [
+   [
+    "knifey",
+    "Knifey"
+   ],
+   [
+    "sweezy",
+    "Sweezy"
+   ],
+   [
+    "portal",
+    "Portal"
+   ]
+  ],
+  "links": {
+   "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/mchol",
+   "Modrinth": "https://modrinth.com/mod/mchol",
+   "GitHub": "https://github.com/ArdinyoGitHub/mchol"
+  },
+  "stats": {
+   "curseforge": "1802943",
+   "modrinth": "mchol"
+  }
+ },
+ {
+  "id": "ardoom",
+  "name": "ARDOOM",
+  "category": "mods",
+  "kind": "Minecraft",
+  "text": "About 50 demons, Doom weapons, Crucible gear and a hell dimension. A NeoForge port of MCDoom by AzureDoom, merged with my own Doom mod.",
+  "logo": [
+   "banner",
+   "ardoom.webp"
+  ],
+  "shots": [
+   [
+    "ardoom",
+    "Two demons lit by a shotgun blast"
+   ],
+   [
+    "ardoom-1",
+    "Shotgun hit"
+   ],
+   [
+    "ardoom-2",
+    "Crucible gear"
+   ],
+   [
+    "ardoom-3",
+    "A demon in the Overworld"
+   ]
+  ],
+  "items": [
+   [
+    "argent_plate",
+    "Argent plate"
+   ],
+   [
+    "argent",
+    "Argent energy"
+   ],
+   [
+    "bfg_cell",
+    "BFG cell"
+   ]
+  ],
+  "links": {
+   "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/ardoom-mcdoom",
+   "GitHub": "https://github.com/ArdinyoGitHub/ardoom"
+  },
+  "stats": {
+   "curseforge": "1819585"
+  }
+ },
+ {
+  "id": "mcstray",
+  "name": "MCSTRAY",
+  "category": "mods",
+  "kind": "Minecraft",
+  "text": "The walled city from Stray, with your drone B-12, robot companions, Zurgs and the Defluxor.",
+  "logo": [
+   "banner",
+   "mcstray.webp"
+  ],
+  "shots": [
+   [
+    "mcstray",
+    "Signs and lanterns in a street of the walled city"
+   ],
+   [
+    "mcstray-1",
+    "Walled City 99"
+   ],
+   [
+    "mcstray-2",
+    "Dead City"
+   ],
+   [
+    "mcstray-3",
+    "B-12"
+   ]
+  ],
+  "items": [
+   [
+    "router",
+    "B-12 router"
+   ],
+   [
+    "receiver",
+    "Distress receiver"
+   ]
+  ],
+  "links": {
+   "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/mcstray",
+   "Modrinth": "https://modrinth.com/mod/mcstray",
+   "GitHub": "https://github.com/ArdinyoGitHub/mcstray"
+  },
+  "stats": {
+   "curseforge": "1821699",
+   "modrinth": "mcstray"
+  }
+ },
+ {
+  "id": "biomes",
+  "name": "Ardinyo's Biomes",
+  "category": "mods",
+  "kind": "Minecraft",
+  "text": "Violet, Crimson, Emerald, Midas and Allay: five biomes that each keep to one color, plus the Prism Dimension and nine wood types.",
+  "logo": [
+   "banner",
+   "biomes.webp"
+  ],
+  "shots": [
+   [
+    "biomes",
+    "The green Emerald biome meeting the golden Midas biome"
+   ],
+   [
+    "biomes-1",
+    "Violet biome"
+   ],
+   [
+    "biomes-2",
+    "Allay biome"
+   ],
+   [
+    "biomes-3",
+    "Midas biome"
+   ],
+   [
+    "biomes-4",
+    "Biome borders"
+   ]
+  ],
+  "items": [
+   [
+    "paradise_dust",
+    "Paradise dust"
+   ],
+   [
+    "midas_leaves",
+    "Midas leaves"
+   ],
+   [
+    "emeralld_leaves",
+    "Emerald leaves"
+   ]
+  ],
+  "links": {
+   "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/ardinyos-biomes",
+   "Modrinth": "https://modrinth.com/mod/ardinyos-biomes",
+   "GitHub": "https://github.com/ArdinyoGitHub/ardinyos-biomes"
+  },
+  "stats": {
+   "curseforge": "895437",
+   "modrinth": "ardinyos-biomes"
+  }
+ },
+ {
+  "id": "artifacts",
+  "name": "The Artifacts",
+  "category": "mods",
+  "kind": "Minecraft",
+  "text": "Two crystals grow in the caves and you can only keep one. Green stops time for 15 seconds, pink turns creatures into allies.",
+  "logo": [
+   "banner",
+   "artifacts.webp"
+  ],
+  "shots": [
+   [
+    "artifacts",
+    "Two figures, one outlined in pink and one in green"
+   ]
+  ],
+  "items": [
+   [
+    "green_crystal",
+    "Time crystal"
+   ],
+   [
+    "pink_crystal",
+    "Charm crystal"
+   ]
+  ],
+  "links": {
+   "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/the-artifacts",
+   "Modrinth": "https://modrinth.com/mod/the-artifacts",
+   "GitHub": "https://github.com/ArdinyoGitHub/the-artifacts"
+  },
+  "stats": {
+   "curseforge": "1782117",
+   "modrinth": "the-artifacts"
+  }
+ },
+ {
+  "id": "dishes",
+  "name": "Ardinyo's Dishes",
+  "category": "mods",
+  "kind": "Minecraft",
+  "text": "16 foods, from carrot cake to Turkish street-food sandwiches.",
+  "logo": [
+   "pixel",
+   "dishes.png"
+  ],
+  "shots": [
+   [
+    "dishes-1",
+    "Some of the foods"
+   ]
+  ],
+  "items": [],
+  "links": {
+   "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/ardinyos-foods",
+   "Modrinth": "https://modrinth.com/mod/ardinyos-dishes",
+   "GitHub": "https://github.com/ArdinyoGitHub/ardinyos-dishes"
+  },
+  "stats": {
+   "curseforge": "533099",
+   "modrinth": "ardinyos-dishes"
+  }
+ },
+ {
+  "id": "nautica-shader",
+  "name": "Nautica Shader",
+  "category": "mods",
+  "kind": "Minecraft",
+  "text": "A shaderpack that keeps deep water clear and colorful, made for MCNAUTICA.",
+  "logo": [
+   "banner",
+   "nautica-shader.webp"
+  ],
+  "shots": [
+   [
+    "nautica-shader",
+    "Deep water with the shader on"
+   ],
+   [
+    "nautica-shader-1",
+    "Sunlit shallows"
+   ],
+   [
+    "nautica-shader-2",
+    "Kelp in clear water"
+   ]
+  ],
+  "items": [],
+  "links": {
+   "CurseForge": "https://www.curseforge.com/minecraft/shaders/nautica-shader"
+  },
+  "stats": {
+   "curseforge": "1857978"
+  }
+ },
+ {
+  "id": "hybrid",
+  "name": "Hybrid Vehicles Deluxe",
+  "category": "mods",
+  "kind": "Subnautica",
+  "text": "Subnautica vehicles fused together, so one machine can drive, fly, walk and launch. In beta.",
+  "shots": [
+   [
+    "hybrid",
+    "A hybrid vehicle parked on a platform at sea"
+   ]
+  ],
+  "items": [],
+  "links": {
+   "Nexus Mods": "https://www.nexusmods.com/subnautica/mods/4344"
+  },
+  "stats": {
+   "nexus": [
+    "subnautica",
+    "4344"
+   ]
+  }
+ },
+ {
+  "id": "forest",
+  "name": "All Weapons Upgradeable",
+  "category": "mods",
+  "kind": "The Forest",
+  "text": "Wrap the katana and climbing axe in cloth, set them on fire, and upgrade them with teeth and feathers.",
+  "shots": [
+   [
+    "forest",
+    "An upgraded katana held up in a forest clearing"
+   ]
+  ],
+  "items": [],
+  "links": {
+   "Nexus Mods": "https://www.nexusmods.com/theforest/mods/63"
+  },
+  "stats": {
+   "nexus": [
+    "theforest",
+    "63"
+   ]
+  }
+ },
+ {
+  "id": "glowing-shield",
+  "name": "Glowing Shield",
+  "category": "mods",
+  "kind": "Minecraft",
+  "text": "Your shield works as a lantern.",
+  "logo": [
+   "icon",
+   "glowing-shield.webp"
+  ],
+  "shots": [],
+  "items": [],
+  "links": {
+   "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/glowing-shield"
+  },
+  "stats": {
+   "curseforge": "1768999"
+  }
+ },
+ {
+  "id": "raid-control",
+  "name": "Raid Control",
+  "category": "mods",
+  "kind": "Minecraft",
+  "text": "Control village raids from the command line.",
+  "logo": [
+   "icon",
+   "raid-control.webp"
+  ],
+  "shots": [],
+  "items": [],
+  "links": {
+   "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/raid-control"
+  },
+  "stats": {
+   "curseforge": "1782101"
+  }
+ }
+]

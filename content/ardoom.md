@@ -1,0 +1,52 @@
+A big Doom mod for Minecraft. It combines my own Doom mod (LQDM) with a port of **[MCDoom](https://github.com/AzureDoom/MCDoom) by AzureDoom**, for NeoForge on Minecraft 26.1.2 and 26.3.
+
+## Demons
+Around 50 demons in four tiers:
+- **Fodder**: Imp, Zombieman, Possessed Soldier, Shotgun Guy, Chaingunner, Lost Soul, Gargoyle, Mecha Zombie...
+- **Heavy**: Cacodemon, Pinky, Revenant, Mancubus, Hell Knight, Arachnotron, Pain Elemental, Whiplash...
+- **Super heavy**: Baron of Hell, Cyberdemon, Marauder, Arch-Vile, Doom Hunter, Summoner...
+- **Bosses**: Icon of Sin, Spider Mastermind, Gladiator, Mother Demon, Arch Maykr
+
+## Weapons
+- MCDoom's 3D animated guns (shotguns, BFG, chaingun, plasma rifle, rocket launcher, Unmaykr and more), crafted at the **Gun Table**
+- **Crucible** gear: swords, blades, axes, halberds and a pickaxe
+- Chainsaws, the Sentinel Hammer, the Doom Blade and the Marauder Axe
+- Guitars: Crucible, Hell, Slayer Tech, Cultist, Maykr and Ancient Sentinel
+- Eternal Pistol and Toxic Shooter
+- Meathook
+
+## Armor
+Doom Slayer armor sets including Classic Doom Marine, Midnight, Praetor Crimson and many MCDoom skins.
+
+## Doom Hell
+A hellish dimension full of demons. Use `/doomhell` to travel there and back.
+
+## Also included
+Preator Fragment ore, Argent energy, Argent Tubes, demon meat, villager trades, chest loot and music discs.
+
+## Requirements
+- NeoForge for Minecraft 26.3 (ARDOOM 2.2.0) or 26.1.2 (ARDOOM 1.0.0)
+- [AzureLib](https://modrinth.com/mod/azurelib)
+- [Common Networking](https://www.curseforge.com/minecraft/mc-mods/common-networking) (by Jaredlll08)
+- [SmartBrainLib](https://modrinth.com/mod/smartbrainlib)
+
+## Credits and license
+This mod contains a modified version of **MCDoom** by **AzureDoom**
+([GitHub](https://github.com/AzureDoom/MCDoom) · [Modrinth](https://modrinth.com/mod/mcdoom) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/mcdoom)).
+All MCDoom code, models, textures, sounds and animations are by AzureDoom.
+
+MCDoom is licensed under [Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
+ARDOOM is distributed under the same license: it is free, will never be paywalled or used commercially, and no additional restrictions are added.
+
+### Changes made to MCDoom
+- Ported from Minecraft 1.21.1 to NeoForge for Minecraft 26.1.2 and 26.3 (code and data updated to the new APIs)
+- Merged into my own Doom mod, LQDM, under the `silly_doom_mod` namespace
+- Doom Hell also appears as a Nether biome (via TerraBlender); Doom ore became the Preator Fragment ore that generates in the Nether and Doom Hell
+- New Argent Tube system: Crucible weapons run on Argent charge that is refilled with tubes filled by killing demons
+- Changed weapon progression: rebalanced Gun Table recipes, legendary weapons (BFG, Unmaykr...) now drop from bosses, more expensive villager trades
+- Sentinel Hammers got a Mace-style smash attack; added Crucible sounds and glow textures
+- Guitars can appear in chests and be hung on walls; BFG got DOOM-style tracer beams
+- Bug fixes (for example, MCDoom melee weapons refilled themselves on every hit)
+- Removed MCDoom's 2D weapons and some unused ammo items
+
+*Not affiliated with or endorsed by id Software or Bethesda. Doom belongs to its respective owners. Not an official MCDoom release; please report ARDOOM problems to me, not to AzureDoom.*

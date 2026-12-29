@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="{{ROOT}}sprites/sandwich.png">
+<link rel="preload" href="{{ROOT}}fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ROOT}}style.css">
+<script src="{{ROOT}}site.js"></script>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<header class="bar">
+  <a class="logo" href="{{ROOT}}./">ardin.dev</a>
+  <nav aria-label="Sections"><a href="{{ROOT}}#software">Software projects</a><a href="{{ROOT}}#mods">Game mods</a></nav>
+  <div class="toggle" role="group" aria-label="Theme"><button type="button" data-set="day">Day</button><button type="button" data-set="night">Night</button></div>
+</header>
+
+{{BODY}}
+
+<footer class="wrap foot">
+  <p class="links"><a href="https://github.com/ArdinyoGitHub">GitHub</a><a href="https://www.curseforge.com/members/ardinyosj/projects">CurseForge</a><a href="https://modrinth.com/user/Ardinyo">Modrinth</a></p>
+  <p>MCNAUTICA, MCHOL, MCSTRAY and ARDOOM are unofficial fan projects, not affiliated with the studios behind the original games. ARDOOM includes MCDoom by AzureDoom, licensed CC BY-NC 4.0.</p>
+  <p>Download counts add up CurseForge, Modrinth and Nexus Mods. They refresh daily, last on {{DATE}}.</p>
+</footer>
+</body>
+</html>
