@@ -44,15 +44,15 @@
   }
  },
  {
-  "id": "bloxfruithook",
-  "name": "bloxfruithook",
+  "id": "dragonhook",
+  "name": "DragonHook",
   "category": "software",
   "kind": "Python",
   "text": "Watches the Blox Fruits market and notifies your phone when a fruit is in stock.",
   "shots": [],
   "items": [],
   "links": {
-   "GitHub": "https://github.com/ArdinyoGitHub/bloxfruithook"
+   "GitHub": "https://github.com/ArdinyoGitHub/dragonhook"
   }
  },
  {
