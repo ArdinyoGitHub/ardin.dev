@@ -82,6 +82,12 @@ def city(x0, base):
     return f'<path class="city" d="{walls}"/><path class="lit" d="{lit}"/>'
 
 
+def sign(file, label, target, x, y, size):
+    """A clickable project logo on a city building."""
+    return (f'<a href="projects/{target}/" tabindex="-1"><title>{h(label)}</title>'
+            f'<image href="logos/{file}" x="{x}" y="{y}" width="{size}" height="{size}" style="image-rendering:auto"/></a>')
+
+
 def cloud(x, y, u=16):
     return f"M{x} {y}h{9 * u}v{u}h{-9 * u}ZM{x + 2 * u} {y - u}h{5 * u}v{u}h{-5 * u}Z"
 
@@ -100,7 +106,8 @@ def scene(kind):
     day = kind == "day"
     sky = (f'<path class="sun" d="M276 130h108v108h-108Z"/><path class="cloud" d="{cloud(520, 130)}{cloud(1180, 90)}{cloud(1560, 210)}{cloud(60, 330, 12)}"/>'
            if day else f'<path class="star" d="{stars}"/><path class="moon" d="M1540 130h84v84h-84Z"/><path class="crater" d="M1561 151h21v21h-21ZM1592 182h14v14h-14Z"/>')
-    behind = "" if day else city(1290, 600)
+    behind = "" if day else (city(1290, 600) + sign("straycat.svg", "Straycat", "straycat", 1466, 436, 48)
+                              + sign("displaytube.webp", "DisplayTube", "displaytube", 1374, 470, 44))
     if day:
         things = (sprite("sandwich", "Sandwich, from Ardinyo's Dishes", "dishes", 540, 56, dy=10)
                   + '<path class="lake" d="M690 752L760 734H930L990 752L930 776H750Z"/>'
