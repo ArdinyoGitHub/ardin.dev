@@ -56,6 +56,22 @@
   }
  },
  {
+  "id": "betthermes",
+  "name": "Betthermes",
+  "category": "software",
+  "kind": "Python",
+  "text": "Personal additions for Hermes Agent: local Turkish and English voice input, an /effort shortcut and session handoff.",
+  "logo": [
+   "banner",
+   "betthermes.webp"
+  ],
+  "shots": [],
+  "items": [],
+  "links": {
+   "GitHub": "https://github.com/ArdinyoGitHub/Betthermes"
+  }
+ },
+ {
   "id": "mcnautica",
   "name": "MCNAUTICA",
   "category": "mods",
