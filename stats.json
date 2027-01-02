@@ -1,50 +1,50 @@
 {
  "mcnautica": {
-  "downloads": 46,
-  "date": "2027-01-01"
+  "downloads": 50,
+  "date": "2027-01-02"
  },
  "mchol": {
-  "downloads": 112,
-  "date": "2027-01-01"
+  "downloads": 117,
+  "date": "2027-01-02"
  },
  "ardoom": {
-  "downloads": 289,
-  "date": "2027-01-01"
+  "downloads": 298,
+  "date": "2027-01-02"
  },
  "mcstray": {
-  "downloads": 75,
-  "date": "2027-01-01"
+  "downloads": 79,
+  "date": "2027-01-02"
  },
  "biomes": {
-  "downloads": 524,
-  "date": "2027-01-01"
+  "downloads": 526,
+  "date": "2027-01-02"
  },
  "artifacts": {
-  "downloads": 88,
-  "date": "2027-01-01"
+  "downloads": 90,
+  "date": "2027-01-02"
  },
  "dishes": {
   "downloads": 629,
-  "date": "2027-01-01"
+  "date": "2027-01-02"
  },
  "nautica-shader": {
-  "downloads": 20,
-  "date": "2027-01-01"
+  "downloads": 22,
+  "date": "2027-01-02"
  },
  "hybrid": {
-  "downloads": 261,
-  "date": "2027-01-01"
+  "downloads": 264,
+  "date": "2027-01-02"
  },
  "forest": {
-  "downloads": 198,
-  "date": "2027-01-01"
+  "downloads": 203,
+  "date": "2027-01-02"
  },
  "glowing-shield": {
-  "downloads": 148,
-  "date": "2027-01-01"
+  "downloads": 150,
+  "date": "2027-01-02"
  },
  "raid-control": {
   "downloads": 13,
-  "date": "2027-01-01"
+  "date": "2027-01-02"
  }
 }
